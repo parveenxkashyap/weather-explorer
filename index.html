@@ -13,10 +13,11 @@
 <p>Stay updated with the latest weather conditions</p>
 </header>
 
-<div class="search-container">
-<input type="text" id="city" placeholder="Enter city name...">
-<button onclick="getWeather()">Search</button>
-</div>
+<form class="search-container" id="searchForm">
+<input type="text" id="city" placeholder="Enter city name..." aria-label="City name" required>
+<button type="submit">Search</button>
+</form>
+<p id="statusMessage" role="status" aria-live="polite" style="text-align:center; min-height:1.25rem; margin-top:0.5rem;"></p>
 
 <div class="weather-container">
 <section class="current-weather">
